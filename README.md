@@ -37,7 +37,7 @@ MSc Financial Engineering (WorldQuant University) and M.Tech CSE (NSUT Delhi). I
 ## Education
 | Degree | Institution | Period |
 |---|---|---|
-| MSc Financial Engineering | WorldQuant University | Oct 2023 – [date] |
+| MSc Financial Engineering | WorldQuant University | Oct 2023 – Sept 2026 |
 | M.Tech Computer Science | NSUT Delhi | 2021 – 2023 |
 | B.Tech Information Technology | Dr. APJ Abdul Kalam Technical University | 2017 – 2021 |
  
