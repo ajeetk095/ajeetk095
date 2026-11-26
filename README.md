@@ -49,7 +49,7 @@ I'm a **Quantitative Finance researcher and Machine Learning engineer** who turn
 ### 🤖 Machine Learning & Other
 | Project | What it does | Stack |
 |---|---|---|
-| [**ML-microdeliquency-prediction-model**](https://github.com/ajeetk095/microcredit-risk-app) | Analysis of micro mobile-finance services | Python |
+| [**ML-microdeliquency-prediction-model**](https://github.com/ajeetk095/ML-microdeliquency-prediction-model) | Analysis of micro mobile-finance services | Python |
 | [**Medical-Data-Extractor**](https://github.com/ajeetk095/Medical-Data-Extractor-) | Python backend that extracts key information from medical documents | Python |
 | [**ML-Titanic-survival-prediction-model**](https://github.com/ajeetk095/ML-Titanic-survival-prediction-model) | Classification exercise | Python |
 | [**cv**](https://github.com/ajeetk095/cv) | Personal CV site | HTML/CSS |
@@ -123,6 +123,11 @@ I'm a **Quantitative Finance researcher and Machine Learning engineer** who turn
 ---
 
 ## 📊 GitHub Dashboard
+
+<p align="center">
+  <!-- Auto-updating Activity Graph: syncs with your commits, PRs, issues, etc. -->
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ajeetk095&theme=vue-dark&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Ajeet's GitHub activity graph" />
+</p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=ajeetk095&theme=vue-dark&hide_border=true" alt="ajeetk095 streak" />
