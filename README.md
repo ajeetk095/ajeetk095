@@ -49,7 +49,7 @@ I'm a **Quantitative Finance researcher and Machine Learning engineer** who turn
 ### 🤖 Machine Learning & Other
 | Project | What it does | Stack |
 |---|---|---|
-| [**ML-microdeliquency-prediction-model**]([https://github.com/ajeetk095/ML-microdeliquency-prediction-model](https://github.com/ajeetk095/microcredit-risk-app)) | Analysis of micro mobile-finance services | Python |
+| [**ML-microdeliquency-prediction-model**](https://github.com/ajeetk095/microcredit-risk-app) | Analysis of micro mobile-finance services | Python |
 | [**Medical-Data-Extractor**](https://github.com/ajeetk095/Medical-Data-Extractor-) | Python backend that extracts key information from medical documents | Python |
 | [**ML-Titanic-survival-prediction-model**](https://github.com/ajeetk095/ML-Titanic-survival-prediction-model) | Classification exercise | Python |
 | [**cv**](https://github.com/ajeetk095/cv) | Personal CV site | HTML/CSS |
