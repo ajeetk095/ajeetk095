@@ -100,7 +100,7 @@ I'm a **Quantitative Finance researcher and Machine Learning engineer** who turn
 
 | Degree | Institution | Period |
 |---|---|---|
-| MSc Financial Engineering | WorldQuant University | Oct 2023 – Present |
+| MSc Financial Engineering | WorldQuant University | Oct 2023 – Sept 2026 |
 | M.Tech Computer Science | NSUT Delhi | 2021 – 2023 |
 | B.Tech Information Technology | Dr. APJ Abdul Kalam Technical University | 2017 – 2021 |
 
